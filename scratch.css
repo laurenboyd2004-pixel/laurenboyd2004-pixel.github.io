@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root { --forest:#203b33; --moss:#6d806a; --cream:#f3f0e8; --paper:#faf9f5; --orange:#bd6d44; --line:#d8d8ca; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--paper); color:var(--forest); font-family:'DM Sans',sans-serif; }
+a { color:inherit; }
+.masthead { min-height:760px; height:100vh; max-height:1000px; background:var(--cream); position:relative; overflow:hidden; padding:28px 7vw; }
+.navline { position:relative; z-index:2; display:flex; align-items:center; justify-content:space-between; }
+.wordmark { font-weight:700; letter-spacing:.15em; font-size:.8rem; text-decoration:none; }
+.wordmark span { color:var(--moss); font-family:'DM Mono',monospace; }
+.return-link,.jump,.text-link { font-size:.86rem; text-decoration:none; border-bottom:1px solid currentColor; padding-bottom:4px; }
+.hero-copy { position:absolute; z-index:1; left:13vw; top:23%; max-width:620px; }
+.kicker { color:var(--orange); font-family:'DM Mono',monospace; font-size:.72rem; letter-spacing:.11em; text-transform:uppercase; }
+h1,h2 { font-family:'Playfair Display',serif; font-weight:500; letter-spacing:-.04em; }
+h1 { font-size:clamp(4rem,9vw,8.3rem); line-height:.94; margin:1.3rem 0; }
+h1 em { color:var(--moss); }
+.intro { font-size:1.12rem; color:#5f6d63; max-width:370px; line-height:1.7; margin-bottom:2rem; }
+.jump span { margin-left:1.5rem; color:var(--orange); }
+.hero-art { position:absolute; width:55%; right:0; bottom:5%; }
+.hero-art img { display:block; width:100%; height:auto; }
+.hero-caption { position:absolute; right:7vw; bottom:3%; color:var(--moss); font: .7rem 'DM Mono',monospace; }
+.section-wrap { padding:110px max(7vw,calc((100vw - 1180px)/2)); }
+.intro-grid { display:grid; grid-template-columns:1fr 1fr; gap:10%; }
+h2 { font-size:clamp(2.8rem,5vw,5rem); line-height:1.02; margin:.5rem 0 1.5rem; }
+.body-copy { color:#66736b; line-height:1.9; max-width:540px; }
+.guide { background:#e7ece4; }
+.section-label { display:flex; align-items:center; justify-content:space-between; max-width:850px; }
+.section-label span { font: .68rem 'DM Mono',monospace; color:var(--moss); letter-spacing:.12em; }
+.steps { max-width:850px; padding-left:1.3rem; margin-top:3rem; }
+.steps>li { padding:1.2rem 0 1.4rem .6rem; border-top:1px solid #cbd3c8; font-size:1.05rem; }
+.steps>li::marker { color:var(--orange); font-family:'DM Mono',monospace; }
+.steps ul { display:flex; flex-wrap:wrap; gap:.45rem 2rem; list-style:circle; margin-top:1rem; padding-left:1.2rem; color:#66736b; font-size:.9rem; }
+.video-panel { background:var(--forest); color:var(--cream); }
+.video-heading { margin-bottom:2.3rem; }
+.video-heading p:not(.kicker) { color:#c5d0c8; }
+.video-frame { width:100%; aspect-ratio:16/9; background:#142923; }
+.video-frame iframe,.tableau-wrap iframe { width:100%; height:100%; border:0; }
+.video-panel .text-link { display:inline-block; margin-top:1.6rem; }
+.data-panel { display:grid; grid-template-columns:.8fr 1.2fr; align-items:center; gap:7%; background:#f3f0e8; }
+.data-copy p:not(.kicker) { line-height:1.8; color:#64736a; }
+.data-copy .text-link { display:inline-block; margin-top:.7rem; }
+.tableau-wrap { height:520px; border:1px solid var(--line); background:#fff; }
+.footer { padding:35px 7vw; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; background:#203b33; color:var(--cream); }
+.footer p { margin:0; font-family:'Playfair Display',serif; font-style:italic; color:#c5d0c8; }
+@media (max-width:750px) { .masthead { min-height:760px; height:95vh; padding:22px 6vw; }.hero-copy { left:8vw; top:19%; }.hero-art { width:95%; right:-18%; bottom:8%; opacity:.86; }.hero-caption { right:6vw; bottom:2%; }.section-wrap { padding:75px 7vw; }.intro-grid,.data-panel { grid-template-columns:1fr; gap:1.5rem; }.tableau-wrap { height:450px; }.steps ul { display:block; }.steps ul li { margin:.5rem 0; }.footer { padding:30px 7vw; } }

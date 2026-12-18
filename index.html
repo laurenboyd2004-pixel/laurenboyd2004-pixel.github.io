@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional portfolio and HTML résumé.">
+  <title>Lauren Boyd | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#18302b; --muted:#61736e; --green:#1c6b56; --pale:#edf4ef; }
+    body { color:var(--ink); font-family:'DM Sans',sans-serif; }
+    h1,h2,h3,.navbar-brand { font-family:Manrope,sans-serif; letter-spacing:-.035em; }
+    .navbar { background:#fff; }
+    .navbar-brand { font-weight:800; color:var(--green); }
+    .hero { background:linear-gradient(120deg,#f3f7f4 0%,#e6f0e9 68%,#d9e9df 100%); }
+    .hero-inner { padding-top:6.5rem; padding-bottom:6.5rem; }
+    .eyebrow { color:var(--green); font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.15em; }
+    .hero h1 { max-width:780px; font-size:clamp(3rem,7vw,5.6rem); line-height:1.02; }
+    .hero p { max-width:600px; color:var(--muted); font-size:1.15rem; }
+    .btn-green { background:var(--green); color:white; border-radius:999px; padding:.8rem 1.25rem; font-weight:600; }
+    .btn-green:hover { background:#155542; color:white; }
+    .section { padding:5rem 0; }
+    .section-heading { font-size:clamp(2rem,4vw,3rem); margin-bottom:1rem; }
+    .muted { color:var(--muted); }
+    .info-card { border:1px solid #e3ebe6; border-radius:1.2rem; padding:1.5rem; height:100%; background:#fff; }
+    .resume-item { border-left:2px solid #c4d9cc; padding:0 0 1.8rem 1.25rem; position:relative; }
+    .resume-item:before { content:''; position:absolute; width:10px; height:10px; border-radius:50%; background:var(--green); left:-6px; top:5px; }
+    .skill { background:var(--pale); color:#275345; padding:.45rem .8rem; border-radius:999px; display:inline-block; margin:.2rem; font-size:.92rem; }
+    footer { background:#17342d; color:#dce9e2; }
+    footer a { color:#dce9e2; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top border-bottom">
+    <div class="container py-2">
+      <a class="navbar-brand" href="#top">Lauren Boyd</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Résumé</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="top">
+    <header class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow mb-3">Portfolio · Résumé</div>
+        <h1>Thoughtful work.<br>Made with purpose.</h1>
+        <p class="mt-4">I’m <strong>Lauren Boyd</strong>, a BYU student exploring predictive analytics, statistics, and finance.</p>
+        <a class="btn btn-green mt-3" href="#resume">Explore my résumé <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-4"><div class="eyebrow mb-2">A little about me</div><h2 class="section-heading">Curious by nature.</h2></div>
+          <div class="col-lg-7 offset-lg-1"><p class="fs-5 muted">I’m currently studying at <strong>Brigham Young University</strong>, with coursework in predictive analytics, statistics, and finance.</p><p class="muted">I’m interested in how data and financial analysis can help people understand business decisions and solve practical problems.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-light" id="resume">
+      <div class="container">
+        <div class="eyebrow mb-2">Experience & education</div><h2 class="section-heading">Résumé</h2>
+        <div class="row g-5 mt-2">
+          <div class="col-lg-6"><h3 class="h4 mb-4">Experience</h3>
+            <p class="muted">Add your roles, organizations, dates, and a few concrete contributions here. Share those details and I can turn them into résumé entries.</p>
+          </div>
+          <div class="col-lg-6"><h3 class="h4 mb-4">Education</h3>
+            <article class="resume-item"><h4 class="h5 mb-1">Undergraduate studies</h4><div class="fw-semibold">Brigham Young University</div><p class="muted mb-0">Coursework includes predictive analytics, statistics, and finance.</p></article>
+            <h3 class="h4 mt-4 mb-3">Selected highlights</h3><p class="muted">Add projects, awards, honors, certifications, or leadership experience you’d like to feature.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="skills">
+      <div class="container"><div class="eyebrow mb-2">What I bring</div><h2 class="section-heading">Skills & strengths</h2>
+        <div class="row g-3 mt-2">
+          <div class="col-md-4"><div class="info-card"><h3 class="h5">Analytics</h3><p class="muted mb-0">Predictive analytics · Statistics · Regression · ANOVA</p></div></div>
+          <div class="col-md-4"><div class="info-card"><h3 class="h5">Finance</h3><p class="muted mb-0">Financial statement analysis · Profitability · Business finance</p></div></div>
+          <div class="col-md-4"><div class="info-card"><h3 class="h5">Interests</h3><p class="muted mb-0">Using data and financial reasoning to explore business questions.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="py-4"><div class="container d-flex flex-wrap justify-content-between gap-2"><span>© 2026 Lauren Boyd</span><span>Built with care · <a href="#top">Back to top</a></span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
