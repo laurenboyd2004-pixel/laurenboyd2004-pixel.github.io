@@ -25,6 +25,7 @@
     .section { padding:5rem 0; }
     .section-heading { font-size:clamp(2rem,4vw,3rem); margin-bottom:1rem; }
     .muted { color:var(--muted); }
+    .profile-photo { display:block; width:100%; max-width:280px; aspect-ratio:4/5; object-fit:cover; object-position:center 42%; border-radius:1.25rem; }
     .info-card { border:1px solid #e3ebe6; border-radius:1.2rem; padding:1.5rem; height:100%; background:#fff; }
     .resume-item { border-left:2px solid #c4d9cc; padding:0 0 1.8rem 1.25rem; position:relative; }
     .resume-item:before { content:''; position:absolute; width:10px; height:10px; border-radius:50%; background:var(--green); left:-6px; top:5px; }
@@ -59,8 +60,9 @@
     <section class="section" id="about">
       <div class="container">
         <div class="row g-5 align-items-start">
-          <div class="col-lg-4"><div class="eyebrow mb-2">A little about me</div><h2 class="section-heading">Curious by nature.</h2></div>
-          <div class="col-lg-7 offset-lg-1"><p class="fs-5 muted">I’m currently studying at <strong>Brigham Young University</strong>, with coursework in predictive analytics, statistics, and finance.</p><p class="muted">I’m interested in how data and financial analysis can help people understand business decisions and solve practical problems.</p></div>
+          <div class="col-lg-3"><div class="eyebrow mb-2">A little about me</div><h2 class="section-heading">Curious by nature.</h2></div>
+          <div class="col-lg-3"><img class="profile-photo" src="assets/lauren.webp" alt="Lauren smiling in a white top"></div>
+          <div class="col-lg-6"><p class="fs-5 muted">I’m currently studying at <strong>Brigham Young University</strong>, with coursework in predictive analytics, statistics, and finance.</p><p class="muted">I’m interested in how data and financial analysis can help people understand business decisions and solve practical problems.</p></div>
         </div>
       </div>
     </section>
